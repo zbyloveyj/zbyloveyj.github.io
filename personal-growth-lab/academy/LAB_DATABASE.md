@@ -1,6 +1,6 @@
 # 全球科研导师与研究团队长期候选库
 
-公开入口：[labs.html](labs.html)。正式数据入口：[data/labs.json](data/labs.json)（主清单及其 `dataParts` 构成完整库）。来源清单：[data/lab-sources.json](data/lab-sources.json)。人工事实更正叠加层：[data/lab-editorial-overrides.json](data/lab-editorial-overrides.json)。来源补充输入：[data/lab-source-additions-2026-10-26.json](data/lab-source-additions-2026-10-26.json) 与 [data/lab-source-additions-2026-11-23.json](data/lab-source-additions-2026-11-23.json)。自动巡检：[data/lab-monitor.json](data/lab-monitor.json)。可重复构建方法见[维护 README](../../.github/lab-directory/README.md)。
+公开入口：[labs.html](labs.html)。正式数据入口：[data/labs.json](data/labs.json)（主清单及其 `dataParts` 构成完整库）。来源清单：[data/lab-sources.json](data/lab-sources.json)。人工事实更正叠加层：[data/lab-editorial-overrides.json](data/lab-editorial-overrides.json)。来源补充输入：[data/lab-source-additions-2026-10-26.json](data/lab-source-additions-2026-10-26.json) 与 [data/lab-source-additions-2026-11-23.json](data/lab-source-additions-2026-11-23.json)、[data/lab-source-additions-2026-11-30.json](data/lab-source-additions-2026-11-30.json)。本轮待去重草稿见[review-queue-2026-11-30.json](../../.github/lab-directory/review-queue-2026-11-30.json)。自动巡检：[data/lab-monitor.json](data/lab-monitor.json)。可重复构建方法见[维护 README](../../.github/lab-directory/README.md)。
 
 ## 收录目的与范围
 
@@ -17,7 +17,7 @@
 | `evidenceLevel` | 本轮数量 | 支持的判断与边界 |
 | --- | ---: | --- |
 | `reviewed` | 18 | 保留原详细卡和稳定 ID，含任职、核心问题、至少两篇可核验代表作、技术平台、适配分析、技能缺口、起步项目、适配边界及逐条来源。A/B/C 描述原卡的能力衔接距离，不是导师实力等级。 |
-| `research_profile` | 932 | 已逐人整理官方个人、研究组、明确归属个人的项目或成果证据。官方人物专题、共享组页面及仅能读取搜索索引的情况须保留范围说明；此层不代表每人均已读网页全文、审阅全部论文或完成适配评估。 |
+| `research_profile` | 937 | 已逐人整理官方个人、研究组、明确归属个人的项目或成果证据。官方人物专题、共享组页面及仅能读取搜索索引的情况须保留范围说明；此层不代表每人均已读网页全文、审阅全部论文或完成适配评估。 |
 | `official_directory` | 11,756 | 核对官方导师、研究组或专题研究人员目录中的身份和明确可见的研究说明；未逐人补齐全部 Research 页面、代表作或指导资格。目录身份不证明排名、经费或当前招生。 |
 | `project_record` | 28,735 | 官方相关科研项目中的具名PI、具体研究题目和项目来源。主题标签由项目标题与研究目标句自动提取，未逐人完成个人研究、现任主聘及博士指导资格核验；项目单位明确标为“项目依托单位”。 |
 
@@ -100,6 +100,20 @@ NIH RePORTER项目页是动态页面，巡检使用官方项目API核对对应�
 现有每周研究任务继续复核来源变化、补充新导师与代表成果；范围包括所有已收录国家及其他相关地区。首要目标是维持长期候选地图，当前职位仅为附加更新。自动研究任务账户、任务ID及用户私人背景不写进公开仓库。不得自动联系导师、发送邮件或提交申请。
 
 `.github/lab-directory/` 保存目录采集方法及经人工复核的研究输入。自动采集输出是**待复核候选**，不能直接覆盖正式库。重新抓取记录抓取时间、解析时间、缓存和失败状态，不把旧缓存标成当天核验。解析失效或数量异常减少时保留正式数据，人工检查后再更新。本轮人工补证从不可变基线重建，具体命令见维护 README；不能反复把已合并的新库当成本轮基线。
+
+## 2026-11-30 重点来源复核与待去重候选
+
+本轮以 main 基线 `6ac213f68d56e971adc2fd992f0c563ca5b567d7` 为准。**正式候选新增 0 条**；没有因目录变更或招聘状态变化删除任何记录。主库继续保持 41,446 条正式候选、18 张 reviewed 详细卡、937 份 research_profile、11,756 条 official_directory 与 28,735 条 project_record。候选数量不包含待去重草稿。
+
+- **Dani S. Bassett：** 直接读取 Yale Engineering 官方个人页，确认 Wu Tsai Professor of Biomedical Engineering、Psychology 附加任职，以及复杂网络、脑连接、人类行为和精神/神经疾病研究范围。保留既有稳定 ID 与 Penn 历史来源；博士后、访问和联合培养机会仍为 `unknown`，未从个人资料页推断名额。
+- **Karolinska Institutet：** 直接读取官方研究组目录及 Gonçalo Castelo-Branco、Daniel Lundqvist、Trung Nghia Vu 的研究组页面，分别补核单细胞/空间表观组与多发性硬化、MEG/on-scalp MEG、单细胞/转录组/宏基因组/代谢组/药物基因组学资料。对已有来源只更新来源级复核时间，不另建重复人物记录。
+- **Rochellys Diaz Heijtz：** 官方研究组页列为 Group leader、Affiliated to Research | Docent，研究肠道微生物组及其代谢物/肽聚糖、早期环境暴露、神经发育和 ASD/ADHD，结合婴儿纵向队列、微生物组/代谢组、干细胞和动物模型。其候选草稿单独放入 `.github/lab-directory/review-queue-2026-11-30.json`，待与全部21个数据分片做稳定ID和同名核查后再决定是否纳入；本轮未把它计入正式候选。
+- **Lara Kular：** 官方页面明确该 Lung-brain Axis team 属于 Maja Jagodic 的 Functional (Epi)genomics of Neuroinflammatory Diseases research group。作为团队/子组来源保留，不计作独立实验室；其研究涉及吸烟、肺—脑轴、多组学、表观遗传和多发性硬化神经炎症。
+- **Wellcome Sanger Institute：** 直接读取当前 Faculty 目录，核验目录明确区分 Current Faculty 与 Alumni；其中 Simon d'Oelsnitz 标注为“starting December 2026”，在正式到任前不写成当前任职。目录页可支持当前名录身份，不自动支持每位成员的具体研究标签。
+- **来源读取边界：** Edinburgh Centre for Discovery Brain Sciences 的研究组目录本次直接打开返回 403；搜索索引结果只显示 PI 名单表及研究兴趣，未读取完整正文，已在待复核队列标为 `web_search_index`，不作为全文复核或当天目录抓取。
+- **自动巡检：** 最新已发布批次为 2026-11-29 03:03:34 UTC：检查 666 个来源（570 个优先来源、96 个轮巡来源），597 个状态为 ok、69 个读取错误、215 个正文 hash 变化提示。当前监测表共 5,465 个来源，其中 4,551 个 ok、914 个 error。hash 变化不等于事实变化；读取错误不等于团队关闭。本轮没有更新任何招聘/联合培养机会状态。
+
+本轮人工复核来源补充批次为 `lab-source-additions-2026-11-30.json`，按幂等规则合并；人工事实更正只通过 `lab-editorial-overrides.json` 追加，不重建或重编号不可变 v7 分片。候选草稿未自动合并，公开数据不包含个人收藏、申请进度、联系记录或私人笔记。
 
 ## 验证与兼容
 
