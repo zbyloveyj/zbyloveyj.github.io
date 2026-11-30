@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "reviewId": "editorial-2026-11-30-sanger-aivc-03",
+  "verifiedAt": "2026-11-30",
+  "refresh": [],
+  "sources": [
+    {
+      "sourceId": "review-sanger-mo-lotfollahi-group-20261130",
+      "id": "review-sanger-mo-lotfollahi-group-20261130",
+      "url": "https://www.sanger.ac.uk/group/lotfollahi-group/",
+      "title": "Lotfollahi Group — Artificial Intelligence for Cell Engineering (AICE) Lab",
+      "institution": "Wellcome Sanger Institute · Cellular Genomics Programme",
+      "country": "英国",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official group page; Vision, Biological systems, AI/high-throughput genomics, perturbation modelling and associated research sections",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "2026-11-30直接读取Wellcome Sanger官方Lotfollahi Group页面。页面明确写明愿景为创建覆盖所有器官每个人类细胞的digital version，并通过Human Cell Atlas参考构建各器官digital twins；方法包括AI/ML、高通量基因组学、成像、大规模扰动实验，以及in vitro系统与in vivo参考的比较。页面还列出iPSC心肌细胞、神经胚形成中的细胞互作/炎症反应、T细胞激活等实验系统。该证据支持直接AIVC/数字细胞目标，但不代表已完成全器官数字孪生。"
+      }
+    }
+  ],
+  "editorialReviewLog": {
+    "reviewId": "editorial-2026-11-30-sanger-aivc-03",
+    "date": "2026-11-30",
+    "summary": "补充Mo Lotfollahi的Sanger官方AICE Group页面。页面明确提出每个人类细胞的digital version和各器官digital twins，故将其AIVC关系从一般细胞建模修正为直接数字细胞/虚拟细胞研究目标；同时明确这仍是研究目标，不是已完成的全器官数字孪生。",
+    "readMethod": "web_open",
+    "scope": "2026-11-30直接读取Wellcome Sanger官方Lotfollahi Group页面。页面明确写明愿景为创建覆盖所有器官每个人类细胞的digital version，并通过Human Cell Atlas参考构建各器官digital twins；方法包括AI/ML、高通量基因组学、成像、大规模扰动实验，以及in vitro系统与in vivo参考的比较。页面还列出iPSC心肌细胞、神经胚形成中的细胞互作/炎症反应、T细胞激活等实验系统。该证据支持直接AIVC/数字细胞目标，但不代表已完成全器官数字孪生。"
+  }
+}
