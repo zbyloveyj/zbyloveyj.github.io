@@ -234,15 +234,17 @@
       "sixAxes": {
         "domains": [
           "AI for Biology",
+          "AI Virtual Cell（直接数字细胞/器官数字孪生目标）",
           "细胞工程",
           "计算生物学",
-          "细胞状态建模"
+          "细胞状态与扰动响应建模"
         ],
         "methods": [
           "人工智能与机器学习",
           "高通量基因组学",
           "成像",
-          "大规模扰动实验"
+          "大规模扰动实验",
+          "in vitro与in vivo参考整合"
         ],
         "diseases": [
           "疾病相关细胞状态与治疗响应（研究目标层面）"
@@ -251,28 +253,32 @@
           "高分辨率基因组数据",
           "细胞表型数据",
           "成像数据",
-          "大规模扰动数据"
+          "大规模扰动数据",
+          "Human Cell Atlas参考数据"
         ],
         "researchScales": [
           "单细胞/细胞状态",
-          "组织/器官细胞行为",
+          "细胞间互作",
+          "组织",
+          "器官",
           "疾病/遗传/环境/治疗响应"
         ],
         "studyDesigns": [
           "高通量扰动实验",
           "计算预测模型",
-          "实验与计算交叉验证"
+          "体外模型与体内参考比较",
+          "跨尺度数字孪生建模"
         ]
       },
       "evidenceDimensions": {
         "researchQuestion": {
-          "summary": "通过AI与实验技术工程化细胞并调节其对疾病和扰动的响应，建立能够模拟细胞对疾病、遗传变异、环境因素和治疗反应的计算模型。",
-          "source": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "summary": "研究目标是创建覆盖各器官每个人类细胞的数字化模型，理解细胞在组织中的行为及其对遗传、疾病、环境和治疗扰动的响应，并通过细胞工程设计更具抗病能力的细胞。",
+          "source": "https://www.sanger.ac.uk/group/lotfollahi-group/",
           "reviewedAt": "2026-11-30"
         },
         "methods": {
-          "summary": "官方页明确列出AI/ML、高通量基因组学、成像和大规模扰动实验。",
-          "source": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "summary": "官方Group页面列出机器学习/人工智能、高通量基因组学、成像、大规模扰动实验，以及将Human Cell Atlas参考与组内数据结合、比较体外模型和体内参考的方法。",
+          "source": "https://www.sanger.ac.uk/group/lotfollahi-group/",
           "reviewedAt": "2026-11-30"
         },
         "representativeOutputs": null,
@@ -283,25 +289,26 @@
           "reviewedAt": "2026-11-30"
         },
         "collaboration": {
-          "summary": "页面列出ELLIS成员及Cambridge Centre for AI in Medicine Associate Faculty身份，均作为附加学术关联，不替代Sanger主聘。",
-          "source": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "summary": "官方Group页面列出参与Human Cell Atlas，并列AI-SEED-RCC合作项目；这些是明确的合作/资源关联，不据此推断所有数据均可无条件访问。",
+          "source": "https://www.sanger.ac.uk/group/lotfollahi-group/",
           "reviewedAt": "2026-11-30"
         },
         "trainingPath": null
       },
       "capabilityBridge": {
         "tier": "B",
-        "fitBasis": "多组学数据与机器学习背景可迁移至细胞状态表示和扰动响应建模；实验扰动与单细胞层面是主要跨越。",
+        "fitBasis": "组学与机器学习经验可衔接细胞状态建模、扰动响应预测和多模态数据整合；主要跨越是单细胞层级、高通量扰动实验、细胞工程与实验验证。",
         "skillGaps": [
-          "单细胞转录组/多组学建模",
-          "CRISPR及高通量扰动设计",
-          "细胞表型与成像数据整合",
-          "深度学习与生成式模型",
+          "单细胞转录组/多组学与细胞状态表示",
+          "CRISPR及高通量扰动实验设计",
+          "成像与高分辨率表型数据整合",
+          "生成式/基础模型与扰动外推",
+          "体外模型和体内参考比较",
           "细胞工程实验验证"
         ],
-        "starterProject": "使用公开单细胞扰动数据复现一个细胞响应预测基线，按未见扰动/细胞类型做外推验证；明确这是细胞行为建模，不宣称已构建完整虚拟细胞。"
+        "starterProject": "以公开单细胞扰动数据和Human Cell Atlas参考为起点，训练细胞状态/扰动响应预测基线，按未见扰动和未见细胞类型评估泛化，再比较体外模型与体内参考的偏差；将其定位为虚拟细胞研究的可复现子任务，不宣称构建完整器官数字孪生。"
       },
-      "aivcRelation": "direct_cell_behavior_modeling_goal_not_explicitly_named_virtual_cell",
+      "aivcRelation": "direct_virtual_cell_digital_twin_program",
       "opportunity": {
         "status": "unknown",
         "verifiedAt": null,
@@ -317,8 +324,21 @@
           "readMethod": "web_open",
           "verifiedAt": "2026-11-30",
           "scope": "直接读取Group Leader身份、AICE研究目标、AI/ML、高通量基因组、成像和扰动实验说明；页面未明确使用virtual cell术语。"
+        },
+        {
+          "url": "https://www.sanger.ac.uk/group/lotfollahi-group/",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "2026-11-30直接读取Wellcome Sanger官方Lotfollahi Group页面。页面明确写明愿景为创建覆盖所有器官每个人类细胞的digital version，并通过Human Cell Atlas参考构建各器官digital twins；方法包括AI/ML、高通量基因组学、成像、大规模扰动实验，以及in vitro系统与in vivo参考的比较。页面还列出iPSC心肌细胞、神经胚形成中的细胞互作/炎症反应、T细胞激活等实验系统。该证据支持直接AIVC/数字细胞目标，但不代表已完成全器官数字孪生。"
         }
-      ]
+      ],
+      "aivcEvidence": {
+        "classification": "direct_AIVC_or_virtual_cell_program_goal",
+        "evidence": "官方Lotfollahi Group页面明确提出为所有器官中的每个人类细胞创建digital version，并以Human Cell Atlas数据构建各器官digital twins；同时使用机器学习和大规模扰动实验建模细胞在组织中的行为及对扰动的响应。",
+        "caveat": "这是研究目标/项目方向，不是已完成全器官数字孪生或临床可用虚拟细胞的证据；不应将其表述为已实现成果。",
+        "source": "https://www.sanger.ac.uk/group/lotfollahi-group/",
+        "reviewedAt": "2026-11-30"
+      }
     },
     {
       "draftKey": "sanger-ben-lehner-20261130",
@@ -684,6 +704,13 @@
       "kind": "research_profile",
       "verifiedAt": "2026-11-30",
       "readMethod": "web_open"
+    },
+    {
+      "sourceId": "review-sanger-mo-lotfollahi-group-20261130",
+      "url": "https://www.sanger.ac.uk/group/lotfollahi-group/",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "readMethod": "web_open"
     }
   ],
   "sangerDirectoryNote": {
@@ -692,9 +719,9 @@
     "scope": "直接读取Current Faculty与Alumni分区；仅将明确列为Current Faculty/Group Leader的个人作为候选草稿入口，未把Alumni或future-start人员写为当前任职。",
     "futureAppointment": "Simon d'Oelsnitz页面标注starting December 2026；在到任日期前不记为当前Sanger任职。",
     "aivcTaxonomy": {
-      "directCellModeling": "Mo Lotfollahi AICE：直接细胞行为建模目标，但官网未明确称为virtual cell。",
-      "perturbationPrediction": "Ben Lehner：DNA序列—蛋白/RNA功能的高通量扰动与预测/机制模型，不是全细胞虚拟模型。",
-      "atlasSupport": "Muzlifah Haniffa：单细胞免疫细胞图谱与Human Cell Atlas关联，不等于AIVC。",
+      "directCellModeling": "Mo Lotfollahi AICE：官方Group页面明确提出每个器官中每个人类细胞的digital version及器官digital twins，归为直接AIVC/数字细胞项目目标；这仍是研究目标，不是已完成的全器官数字孪生。",
+      "perturbationPrediction": "Ben Lehner：DNA序列—蛋白/RNA功能的高通量扰动与预测/机制模型，归为扰动预测方法，不是全细胞虚拟模型。",
+      "atlasSupport": "Muzlifah Haniffa：单细胞免疫细胞图谱与Human Cell Atlas关联，归为图谱/评价支撑，不等于AIVC。",
       "notAIVC": "Trevor Lawley和Nicholas Thomson的当前页面分别支持宿主—微生物互作、细菌进化/传播；不因测序或微生物研究自动标注AIVC。"
     }
   }
