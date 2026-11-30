@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "reviewId": "lab-review-queue-2026-11-30-ki-sanger",
+  "createdAt": "2026-11-30",
+  "immutableBaseCommit": "6ac213f68d56e971adc2fd992f0c563ca5b567d7",
+  "status": "draft_only_not_merged",
+  "formalCandidateAdds": 0,
+  "summary": "本轮从Karolinska官方研究组目录发现一个高度相关的微生物组—肠脑轴研究组，先形成待去重草稿；其余页面用于既有来源刷新或子团队关系说明。草稿未进入41,446条正式目录。",
+  "candidateDrafts": [
+    {
+      "draftKey": "ki-rochellys-diaz-heijtz-20261130",
+      "name": "Rochellys Diaz Heijtz",
+      "recordType": "research_group_leader",
+      "institution": "Karolinska Institutet · Department of Neuroscience",
+      "country": "瑞典",
+      "role": "Group leader; Affiliated to Research | Docent",
+      "roleStatus": "official_group_leader_identity",
+      "candidateStatus": "pending_identity_dedup",
+      "evidenceLevel": "official_directory_draft",
+      "tier": "D",
+      "profileUrl": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/microbiota-gut-brain-axis-and-neurodevelopment-rochellys-diaz-heijtz-research-group",
+      "identityBasis": "KI官方研究组页Staff and contact部分明确列为Group leader，并列Affiliated to Research | Docent；未推断为Professor。",
+      "researchQuestion": "肠道微生物及其代谢物和细菌组分（特别是peptidoglycans）如何与遗传易感性及孕期/早期环境暴露相互作用，影响脑发育、神经环路、行为及神经发育障碍风险。",
+      "sixAxes": {
+        "domains": [
+          "微生物组",
+          "肠脑轴",
+          "神经发育",
+          "精神/神经发育障碍"
+        ],
+        "methods": [
+          "肠道微生物组分析",
+          "代谢组分析",
+          "纵向队列分析",
+          "动物模型",
+          "干细胞模型"
+        ],
+        "diseases": [
+          "自闭症谱系障碍",
+          "注意缺陷多动障碍"
+        ],
+        "modalities": [
+          "婴儿纵向队列",
+          "肠道微生物组",
+          "代谢组",
+          "干细胞模型",
+          "动物模型"
+        ],
+        "researchScales": [
+          "微生物/微生物代谢物",
+          "宿主免疫信号",
+          "神经环路",
+          "行为",
+          "神经发育"
+        ],
+        "studyDesigns": [
+          "纵向人群队列",
+          "动物实验",
+          "转化研究"
+        ]
+      },
+      "representativeOutputs": [
+        {
+          "title": "Characterizing the metabolomic signature of attention-deficit hyperactivity disorder in twins",
+          "venue": "Neuropharmacology",
+          "year": 2023,
+          "evidence": "KI官方研究组页列出题目、作者和期刊信息；本轮未阅读全文。"
+        },
+        {
+          "title": "Perturbation of maternal gut microbiota in mice during a critical perinatal window influences early neurobehavioral outcomes in offspring",
+          "venue": "Neuropharmacology",
+          "year": 2023,
+          "evidence": "KI官方研究组页列出题目、作者和期刊信息；本轮未阅读全文。"
+        },
+        {
+          "title": "Bacterial Peptidoglycans from Microbiota in Neurodevelopment and Behavior",
+          "venue": "Trends in Molecular Medicine",
+          "year": 2020,
+          "evidence": "KI官方研究组页列出综述题目、作者和期刊信息；本轮未阅读全文。"
+        },
+        {
+          "title": "Normal gut microbiota modulates brain development and behavior",
+          "venue": "PNAS",
+          "year": 2011,
+          "evidence": "KI官方研究组页列出题目、作者和期刊信息；本轮未阅读全文。"
+        }
+      ],
+      "capabilityBridge": {
+        "tier": "D",
+        "generalPath": "具有微生物组/组学与脑影像背景的申请者，可从微生物组—代谢物—神经发育表型的纵向关联分析切入，再逐步连接微生物来源分子、免疫信号和神经环路机制。",
+        "skillGaps": [
+          "婴幼儿纵向队列与发育表型建模",
+          "微生物代谢物注释及靶向/非靶向代谢组",
+          "微生物来源肽聚糖等细菌组分的机制研究",
+          "神经发育与动物/干细胞模型"
+        ],
+        "starterProject": "基于公开纵向队列或可访问的公开数据，复现早期生命阶段肠道微生物组与代谢组特征分析，重点检查混杂因素、时间窗和多重检验；在无实验数据前不宣称因果机制。"
+      },
+      "opportunity": {
+        "status": "unknown",
+        "verifiedAt": null,
+        "notes": "本轮未核验博士后、博士联合培养、访问或具体名额；不推断招生。"
+      },
+      "dedup": {
+        "status": "unresolved",
+        "reason": "未能在本次远程审阅中读取并检索全部21个正式数据分片；正式纳入前必须按完整姓名、机构及官方个人/研究组身份核对所有稳定ID，防止同名或重复组记录。"
+      },
+      "sources": [
+        {
+          "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "官方研究组目录；本轮仅检查与相关研究方向的目录条目和链接，非全库穷尽审阅。"
+        },
+        {
+          "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/microbiota-gut-brain-axis-and-neurodevelopment-rochellys-diaz-heijtz-research-group",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "直接读取研究介绍、Staff and contact、研究方向及所列成果；未逐篇阅读全文。"
+        }
+      ]
+    }
+  ],
+  "relatedGroupNotes": [
+    {
+      "name": "Lara Kular — Lung-brain Axis team",
+      "institution": "Karolinska Institutet",
+      "relation": "官方页面明确隶属Maja Jagodic的Functional (Epi)genomics of Neuroinflammatory Diseases研究组；不作为独立实验室重复计数。",
+      "research": "吸烟相关肺—脑轴、多组学、表观遗传和多发性硬化神经炎症。",
+      "source": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/lung-brain-axis-lara-kulars-team"
+    }
+  ],
+  "searchIndexOnlyAlerts": [
+    {
+      "url": "https://discovery-brain-sciences.ed.ac.uk/our-staff/research-groups",
+      "readMethod": "web_search_index",
+      "status": "direct_open_403",
+      "scope": "搜索索引结果显示该目录为Centre for Discovery Brain Sciences的PI/研究组表，并返回部分姓名、研究兴趣和主题；本次直接打开返回403，未读取完整正文，不更新人工verifiedAt。"
+    }
+  ],
+  "monitoringSnapshot": {
+    "checkedAt": "2026-11-29T03:03:34+00:00",
+    "latestBatch": {
+      "checked": 666,
+      "prioritySources": 570,
+      "rotatingProfiles": 96,
+      "ok": 597,
+      "error": 69,
+      "changed": 215
+    },
+    "allTrackedSources": 5465,
+    "allStates": {
+      "ok": 4551,
+      "error": 914
+    },
+    "note": "hash变化和读取失败均为机器监测信号，不等于内容事实变化或研究组关闭。"
+  }
+}
