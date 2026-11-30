@@ -17,7 +17,7 @@
       "roleStatus": "official_group_leader_identity",
       "candidateStatus": "pending_identity_dedup",
       "evidenceLevel": "official_directory_draft",
-      "tier": "D",
+      "tier": "A",
       "profileUrl": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/microbiota-gut-brain-axis-and-neurodevelopment-rochellys-diaz-heijtz-research-group",
       "identityBasis": "KI官方研究组页Staff and contact部分明确列为Group leader，并列Affiliated to Research | Docent；未推断为Professor。",
       "researchQuestion": "肠道微生物及其代谢物和细菌组分（特别是peptidoglycans）如何与遗传易感性及孕期/早期环境暴露相互作用，影响脑发育、神经环路、行为及神经发育障碍风险。",
@@ -86,7 +86,7 @@
         }
       ],
       "capabilityBridge": {
-        "tier": "D",
+        "tier": "A",
         "generalPath": "具有微生物组/组学与脑影像背景的申请者，可从微生物组—代谢物—神经发育表型的纵向关联分析切入，再逐步连接微生物来源分子、免疫信号和神经环路机制。",
         "skillGaps": [
           "婴幼儿纵向队列与发育表型建模",
@@ -94,7 +94,8 @@
           "微生物来源肽聚糖等细菌组分的机制研究",
           "神经发育与动物/干细胞模型"
         ],
-        "starterProject": "基于公开纵向队列或可访问的公开数据，复现早期生命阶段肠道微生物组与代谢组特征分析，重点检查混杂因素、时间窗和多重检验；在无实验数据前不宣称因果机制。"
+        "starterProject": "基于公开纵向队列或可访问的公开数据，复现早期生命阶段肠道微生物组与代谢组特征分析，重点检查混杂因素、时间窗和多重检验；在无实验数据前不宣称因果机制。",
+        "fitBasis": "微生物组—脑发育问题与组学方法均有直接衔接；A仅表示能力迁移距离较近，不代表导师实力或录取概率。神经发育领域与成人MDD/SZ/BD仍有研究问题差异。"
       },
       "opportunity": {
         "status": "unknown",
@@ -119,6 +120,499 @@
           "scope": "直接读取研究介绍、Staff and contact、研究方向及所列成果；未逐篇阅读全文。"
         }
       ]
+    },
+    {
+      "draftKey": "sanger-trevor-lawley-20261130",
+      "name": "Trevor Lawley",
+      "recordType": "research_group_leader",
+      "institution": "Wellcome Sanger Institute",
+      "country": "英国",
+      "role": "Group Leader · Lawley Lab",
+      "roleStatus": "current_faculty_group_leader",
+      "candidateStatus": "pending_identity_dedup",
+      "evidenceLevel": "official_directory_draft",
+      "tier": "A",
+      "profileUrl": "https://www.sanger.ac.uk/person/lawley-trevor/",
+      "identityBasis": "Sanger当前Faculty目录列为Group Leader；个人官方页列Group Leader并链接Lawley Lab — Host-microbiota interactions。",
+      "sixAxes": {
+        "domains": [
+          "微生物组",
+          "宿主—微生物互作",
+          "微生物基因组学"
+        ],
+        "methods": [
+          "高通量基因组测序",
+          "微生物群落分析",
+          "宿主—微生物互作研究"
+        ],
+        "diseases": [
+          "微生物群落失衡相关疾病",
+          "感染与黏膜健康/疾病"
+        ],
+        "modalities": [
+          "黏膜部位微生物",
+          "临床样本",
+          "小鼠模型",
+          "微生物基因组数据"
+        ],
+        "researchScales": [
+          "微生物群落",
+          "宿主黏膜",
+          "宿主—微生物互作",
+          "疾病/传播"
+        ],
+        "studyDesigns": [
+          "临床样本研究",
+          "动物模型研究",
+          "基因组测序与比较分析"
+        ]
+      },
+      "evidenceDimensions": {
+        "researchQuestion": {
+          "summary": "研究黏膜表面（肠道、鼻咽、生殖泌尿道）微生物与宿主在健康和疾病中的相互作用，以及微生物群落失衡相关疾病的干预可能。",
+          "source": "https://www.sanger.ac.uk/person/lawley-trevor/",
+          "reviewedAt": "2026-11-30"
+        },
+        "methods": {
+          "summary": "官方页明确列出高通量基因组测序、临床样本和小鼠模型。",
+          "source": "https://www.sanger.ac.uk/person/lawley-trevor/",
+          "reviewedAt": "2026-11-30"
+        },
+        "representativeOutputs": null,
+        "openResources": null,
+        "translation": null,
+        "collaboration": null,
+        "trainingPath": null
+      },
+      "capabilityBridge": {
+        "tier": "A",
+        "fitBasis": "宏基因组/微生物群落分析与研究问题直接相邻；但其主线是黏膜宿主—微生物与感染/疾病，不应自动等同于肠脑轴或精神疾病研究。",
+        "skillGaps": [
+          "微生物生态与菌株/功能层级分析",
+          "黏膜免疫和宿主互作机制",
+          "临床微生物样本处理",
+          "动物模型与实验验证"
+        ],
+        "starterProject": "基于公开黏膜或肠道宏基因组数据复现疾病相关群落与功能变化，并区分菌群组成、菌株层级和宿主表型；不将相关性直接解释为机制。"
+      },
+      "aivcRelation": "none_evidenced",
+      "opportunity": {
+        "status": "unknown",
+        "verifiedAt": null,
+        "notes": "未核验博士后、访问或联合培养名额。"
+      },
+      "dedup": {
+        "status": "unresolved",
+        "reason": "尚未检索全部21个正式数据分片；正式合并前需核对姓名、Sanger与其他可能机构关联及现有稳定ID。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sanger.ac.uk/person/lawley-trevor/",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "直接读取个人页的Group Leader身份和Host-microbiota interactions研究描述；未阅读全文献。"
+        }
+      ]
+    },
+    {
+      "draftKey": "sanger-mo-lotfollahi-20261130",
+      "name": "Mo Lotfollahi",
+      "recordType": "research_group_leader",
+      "institution": "Wellcome Sanger Institute · Cellular Genomics Programme",
+      "country": "英国",
+      "role": "Group Leader · Artificial Intelligence for Cell Engineering (AICE) Lab",
+      "additionalAffiliations": [
+        "ELLIS member",
+        "Associate Faculty, Cambridge Centre for AI in Medicine, University of Cambridge"
+      ],
+      "roleStatus": "current_faculty_group_leader",
+      "candidateStatus": "pending_identity_dedup",
+      "evidenceLevel": "official_directory_draft",
+      "tier": "B",
+      "profileUrl": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+      "identityBasis": "Sanger当前Faculty目录列为Group Leader；个人官方页列明AICE Lab及Cellular Genomics programme，并说明Cambridge/ELLIS为附加关联。",
+      "sixAxes": {
+        "domains": [
+          "AI for Biology",
+          "细胞工程",
+          "计算生物学",
+          "细胞状态建模"
+        ],
+        "methods": [
+          "人工智能与机器学习",
+          "高通量基因组学",
+          "成像",
+          "大规模扰动实验"
+        ],
+        "diseases": [
+          "疾病相关细胞状态与治疗响应（研究目标层面）"
+        ],
+        "modalities": [
+          "高分辨率基因组数据",
+          "细胞表型数据",
+          "成像数据",
+          "大规模扰动数据"
+        ],
+        "researchScales": [
+          "单细胞/细胞状态",
+          "组织/器官细胞行为",
+          "疾病/遗传/环境/治疗响应"
+        ],
+        "studyDesigns": [
+          "高通量扰动实验",
+          "计算预测模型",
+          "实验与计算交叉验证"
+        ]
+      },
+      "evidenceDimensions": {
+        "researchQuestion": {
+          "summary": "通过AI与实验技术工程化细胞并调节其对疾病和扰动的响应，建立能够模拟细胞对疾病、遗传变异、环境因素和治疗反应的计算模型。",
+          "source": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "reviewedAt": "2026-11-30"
+        },
+        "methods": {
+          "summary": "官方页明确列出AI/ML、高通量基因组学、成像和大规模扰动实验。",
+          "source": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "reviewedAt": "2026-11-30"
+        },
+        "representativeOutputs": null,
+        "openResources": null,
+        "translation": {
+          "summary": "官方页陈述目标是推动细胞工程相关治疗并促进从实验室到患者的转化；这是研究目标，不代表已有临床疗效证据。",
+          "source": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "reviewedAt": "2026-11-30"
+        },
+        "collaboration": {
+          "summary": "页面列出ELLIS成员及Cambridge Centre for AI in Medicine Associate Faculty身份，均作为附加学术关联，不替代Sanger主聘。",
+          "source": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "reviewedAt": "2026-11-30"
+        },
+        "trainingPath": null
+      },
+      "capabilityBridge": {
+        "tier": "B",
+        "fitBasis": "多组学数据与机器学习背景可迁移至细胞状态表示和扰动响应建模；实验扰动与单细胞层面是主要跨越。",
+        "skillGaps": [
+          "单细胞转录组/多组学建模",
+          "CRISPR及高通量扰动设计",
+          "细胞表型与成像数据整合",
+          "深度学习与生成式模型",
+          "细胞工程实验验证"
+        ],
+        "starterProject": "使用公开单细胞扰动数据复现一个细胞响应预测基线，按未见扰动/细胞类型做外推验证；明确这是细胞行为建模，不宣称已构建完整虚拟细胞。"
+      },
+      "aivcRelation": "direct_cell_behavior_modeling_goal_not_explicitly_named_virtual_cell",
+      "opportunity": {
+        "status": "unknown",
+        "verifiedAt": null,
+        "notes": "未核验博士后、访问或联合培养名额。"
+      },
+      "dedup": {
+        "status": "unresolved",
+        "reason": "尚未检索全部21个正式数据分片；正式合并前需核对Sanger主聘、Cambridge附加身份和现有稳定ID。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "直接读取Group Leader身份、AICE研究目标、AI/ML、高通量基因组、成像和扰动实验说明；页面未明确使用virtual cell术语。"
+        }
+      ]
+    },
+    {
+      "draftKey": "sanger-ben-lehner-20261130",
+      "name": "Ben Lehner",
+      "recordType": "research_group_leader",
+      "institution": "Wellcome Sanger Institute · Generative Genomics Programme",
+      "country": "英国",
+      "role": "Head of Generative Genomics · Senior Group Leader",
+      "additionalAffiliations": [
+        "Co-founder and co-chair, Barcelona Collaboratorium for Modelling and Predictive Biology"
+      ],
+      "roleStatus": "current_senior_group_leader",
+      "candidateStatus": "pending_identity_dedup",
+      "evidenceLevel": "official_directory_draft",
+      "tier": "B",
+      "profileUrl": "https://www.sanger.ac.uk/person/lehner-ben/",
+      "identityBasis": "Sanger当前Faculty目录及个人官方页均列Head of Generative Genomics；个人页时间线列Senior Group Leader及Barcelona Collaboratorium共同创始人/共同主席。",
+      "sixAxes": {
+        "domains": [
+          "AI for Biology",
+          "生成基因组学",
+          "计算生物学",
+          "基因组学"
+        ],
+        "methods": [
+          "高通量定量扰动实验",
+          "DNA序列到功能预测",
+          "机制模型",
+          "统计学习与机器学习"
+        ],
+        "diseases": [
+          "遗传变异相关疾病（分子机制层面）"
+        ],
+        "modalities": [
+          "DNA变异文库",
+          "蛋白/RNA功能测定",
+          "测序数据",
+          "人类遗传数据",
+          "模式生物"
+        ],
+        "researchScales": [
+          "DNA序列",
+          "蛋白/RNA分子功能",
+          "变异效应",
+          "表型"
+        ],
+        "studyDesigns": [
+          "大规模实验扰动",
+          "高通量测序",
+          "预测/机制建模"
+        ]
+      },
+      "evidenceDimensions": {
+        "researchQuestion": {
+          "summary": "研究DNA序列如何编码蛋白与RNA功能，预测变异和突变的功能后果，并建立可用于生物工程的机制/预测模型。",
+          "source": "https://www.sanger.ac.uk/person/lehner-ben/",
+          "reviewedAt": "2026-11-30"
+        },
+        "methods": {
+          "summary": "官方页明确列出大规模定量扰动实验、DNA变异文库、选择实验与测序计数，以及统计/机器学习和机制建模。",
+          "source": "https://www.sanger.ac.uk/person/lehner-ben/",
+          "reviewedAt": "2026-11-30"
+        },
+        "representativeOutputs": null,
+        "openResources": null,
+        "translation": null,
+        "collaboration": {
+          "summary": "页面列出Barcelona Collaboratorium for Modelling and Predictive Biology共同创始人/共同主席身份；Sanger为当前主要机构，其他历史CRG任职不作为当前主聘。",
+          "source": "https://www.sanger.ac.uk/person/lehner-ben/",
+          "reviewedAt": "2026-11-30"
+        },
+        "trainingPath": null
+      },
+      "capabilityBridge": {
+        "tier": "B",
+        "fitBasis": "组学与计算建模能力可迁移至序列—功能预测和扰动数据分析；蛋白/RNA分子生物物理及高通量功能实验是主要新技能。",
+        "skillGaps": [
+          "蛋白质/RNA序列建模",
+          "深度突变扫描与功能测定数据",
+          "蛋白结构/稳定性/结合机制",
+          "高通量实验设计",
+          "序列模型评估与外推"
+        ],
+        "starterProject": "选择公开深度突变扫描数据，建立序列到蛋白功能的基线预测模型，并按蛋白家族或实验批次评估外推能力。"
+      },
+      "aivcRelation": "perturbation_prediction_sequence_to_function_not_whole_cell_virtual_cell",
+      "opportunity": {
+        "status": "unknown",
+        "verifiedAt": null,
+        "notes": "未核验博士后、访问或联合培养名额。"
+      },
+      "dedup": {
+        "status": "unresolved",
+        "reason": "尚未检索全部21个正式数据分片；正式合并前需核对Sanger当前任职、Barcelona Collaboratorium合作关联与现有稳定ID。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sanger.ac.uk/person/lehner-ben/",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "直接读取个人页Head of Generative Genomics、研究问题、方法和时间线；未阅读全文献。"
+        }
+      ]
+    },
+    {
+      "draftKey": "sanger-muzlifah-haniffa-20261130",
+      "name": "Muzlifah Haniffa",
+      "recordType": "research_group_leader",
+      "institution": "Wellcome Sanger Institute · Cellular Genomics Programme",
+      "country": "英国",
+      "role": "Head of Cellular Genomics · Senior Group Leader · Deputy Director",
+      "additionalAffiliations": [
+        "Professor of Clinical Dermatology, University of Cambridge",
+        "Co-chair, Human Cell Atlas"
+      ],
+      "roleStatus": "current_senior_group_leader",
+      "candidateStatus": "pending_identity_dedup",
+      "evidenceLevel": "official_directory_draft",
+      "tier": "B",
+      "profileUrl": "https://www.sanger.ac.uk/external_person/haniffa-muzlifah/",
+      "identityBasis": "Sanger当前Faculty目录及个人官方页列Head of Cellular Genomics、Senior Group Leader、Deputy Director；个人页列Cambridge教授和Human Cell Atlas共同主席身份。",
+      "sixAxes": {
+        "domains": [
+          "单细胞组学",
+          "细胞基因组学",
+          "免疫学",
+          "人类细胞图谱"
+        ],
+        "methods": [
+          "单细胞基因组学",
+          "细胞群体图谱研究"
+        ],
+        "diseases": [
+          "组织稳态与疾病发病机制（官方页面概括）"
+        ],
+        "modalities": [
+          "单细胞基因组数据",
+          "人体组织/免疫细胞群体"
+        ],
+        "researchScales": [
+          "细胞群体",
+          "组织稳态",
+          "人类免疫系统发育"
+        ],
+        "studyDesigns": [
+          "单细胞图谱与发育/疾病研究"
+        ]
+      },
+      "evidenceDimensions": {
+        "researchQuestion": {
+          "summary": "利用单细胞基因组学理解组织稳态、免疫与疾病发病机制，并解析人类免疫系统的发育和功能成熟。",
+          "source": "https://www.sanger.ac.uk/external_person/haniffa-muzlifah/",
+          "reviewedAt": "2026-11-30"
+        },
+        "methods": {
+          "summary": "官方页明确说明团队开创性应用单细胞基因组学技术研究组织与免疫细胞群体。",
+          "source": "https://www.sanger.ac.uk/external_person/haniffa-muzlifah/",
+          "reviewedAt": "2026-11-30"
+        },
+        "representativeOutputs": null,
+        "openResources": null,
+        "translation": null,
+        "collaboration": {
+          "summary": "个人页列明Human Cell Atlas共同主席身份及Cambridge教授任职；该信息支持合作/组织关联，不等于团队拥有全部HCA数据资源。",
+          "source": "https://www.sanger.ac.uk/external_person/haniffa-muzlifah/",
+          "reviewedAt": "2026-11-30"
+        },
+        "trainingPath": null
+      },
+      "capabilityBridge": {
+        "tier": "B",
+        "fitBasis": "组学与生物医学数据分析可衔接单细胞免疫图谱；脑影像方法迁移有限，需要补足免疫学和单细胞实验/分析。",
+        "skillGaps": [
+          "单细胞数据处理与细胞注释",
+          "免疫细胞发育与组织免疫学",
+          "单细胞实验技术理解",
+          "跨组织/跨队列整合"
+        ],
+        "starterProject": "使用公开Human Cell Atlas数据复现一个免疫细胞群体注释与组织比较分析，严格记录样本来源、批次和细胞注释证据。"
+      },
+      "aivcRelation": "atlas_support_not_virtual_cell_or_perturbation_model",
+      "opportunity": {
+        "status": "unknown",
+        "verifiedAt": null,
+        "notes": "未核验博士后、访问或联合培养名额。"
+      },
+      "dedup": {
+        "status": "unresolved",
+        "reason": "尚未检索全部21个正式数据分片；正式合并前需核对Sanger与Cambridge双重身份及现有稳定ID。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sanger.ac.uk/external_person/haniffa-muzlifah/",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "直接读取Sanger官方个人页，核验职务、单细胞研究目标、Human Cell Atlas和Cambridge附加任职；未阅读全文献。"
+        }
+      ]
+    },
+    {
+      "draftKey": "sanger-nicholas-thomson-20261130",
+      "name": "Nicholas Robert Thomson",
+      "recordType": "research_group_leader",
+      "institution": "Wellcome Sanger Institute · Parasites and Microbes Programme",
+      "country": "英国",
+      "role": "Head of Parasites and Microbes Programme · Group Leader",
+      "additionalAffiliations": [
+        "Professor of Bacterial Genomics and Evolution, London School of Hygiene & Tropical Medicine"
+      ],
+      "roleStatus": "current_group_leader",
+      "candidateStatus": "pending_identity_dedup",
+      "evidenceLevel": "official_directory_draft",
+      "tier": "C",
+      "profileUrl": "https://www.sanger.ac.uk/person/thomson-nicholas/",
+      "identityBasis": "Sanger当前Faculty目录及个人官方页列Head of Parasites and Microbes Programme与Group Leader；个人页列LSHTM教授任职。",
+      "sixAxes": {
+        "domains": [
+          "细菌基因组学",
+          "病原体进化",
+          "感染基因组学"
+        ],
+        "methods": [
+          "细菌比较基因组学",
+          "进化与传播分析",
+          "生物信息学"
+        ],
+        "diseases": [
+          "性传播疾病",
+          "腹泻性疾病"
+        ],
+        "modalities": [
+          "细菌基因组数据",
+          "病原体遗传变异"
+        ],
+        "researchScales": [
+          "细菌基因组",
+          "病原体群体",
+          "传播与进化"
+        ],
+        "studyDesigns": [
+          "比较/进化基因组学",
+          "病原体传播研究"
+        ]
+      },
+      "evidenceDimensions": {
+        "researchQuestion": {
+          "summary": "研究细菌进化与传播，重点关注性传播疾病和腹泻性疾病。",
+          "source": "https://www.sanger.ac.uk/person/thomson-nicholas/",
+          "reviewedAt": "2026-11-30"
+        },
+        "methods": {
+          "summary": "官方页明确称其为microbiologist and bioinformatician，并将研究组命名为Bacterial genomics and evolution。",
+          "source": "https://www.sanger.ac.uk/person/thomson-nicholas/",
+          "reviewedAt": "2026-11-30"
+        },
+        "representativeOutputs": null,
+        "openResources": null,
+        "translation": null,
+        "collaboration": {
+          "summary": "个人页列明其在London School of Hygiene & Tropical Medicine兼任Professor of Bacterial Genomics and Evolution；保留多机构关联，不将两处身份重复计为两个实验室。",
+          "source": "https://www.sanger.ac.uk/person/thomson-nicholas/",
+          "reviewedAt": "2026-11-30"
+        },
+        "trainingPath": null
+      },
+      "capabilityBridge": {
+        "tier": "C",
+        "fitBasis": "宏基因组与生物信息方法可迁移至病原体基因组分析，但其主线是细菌进化/传播和感染病，不等于肠道微生物组或肠脑轴。",
+        "skillGaps": [
+          "病原体基因组组装/变异分析",
+          "系统发育与传播动力学",
+          "感染流行病学",
+          "菌株级比较基因组学"
+        ],
+        "starterProject": "使用公开细菌病原体基因组数据完成菌株比较、系统发育和传播簇识别；明确研究对象是病原体基因组，不标注为微生物组研究。"
+      },
+      "aivcRelation": "none_evidenced",
+      "opportunity": {
+        "status": "unknown",
+        "verifiedAt": null,
+        "notes": "未核验博士后、访问或联合培养名额。"
+      },
+      "dedup": {
+        "status": "unresolved",
+        "reason": "尚未检索全部21个正式数据分片；正式合并前需核对Sanger与LSHTM双重身份及现有稳定ID。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sanger.ac.uk/person/thomson-nicholas/",
+          "readMethod": "web_open",
+          "verifiedAt": "2026-11-30",
+          "scope": "直接读取Sanger官方个人页，核验职务、多机构关联、细菌进化/传播研究主题；未阅读全文献。"
+        }
+      ]
     }
   ],
   "relatedGroupNotes": [
@@ -139,20 +633,69 @@
     }
   ],
   "monitoringSnapshot": {
-    "checkedAt": "2026-11-29T03:03:34+00:00",
+    "checkedAt": "2026-11-30T01:59:06+00:00",
     "latestBatch": {
       "checked": 666,
       "prioritySources": 570,
       "rotatingProfiles": 96,
-      "ok": 597,
-      "error": 69,
-      "changed": 215
+      "ok": 513,
+      "error": 153,
+      "changed": 216
     },
-    "allTrackedSources": 5465,
+    "allTrackedSources": 5561,
     "allStates": {
-      "ok": 4551,
-      "error": 914
+      "ok": 4563,
+      "error": 998
     },
-    "note": "hash变化和读取失败均为机器监测信号，不等于内容事实变化或研究组关闭。"
+    "note": "hash变化和读取失败均为机器监测信号，不等于内容事实变化或研究组关闭。新增Sanger个体来源在本轮进入source-additions，待下一次来源轮巡加入监测。"
+  },
+  "sourceRefreshes": [
+    {
+      "sourceId": "review-sanger-trevor-lawley-20261130",
+      "url": "https://www.sanger.ac.uk/person/lawley-trevor/",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "readMethod": "web_open"
+    },
+    {
+      "sourceId": "review-sanger-mo-lotfollahi-20261130",
+      "url": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "readMethod": "web_open"
+    },
+    {
+      "sourceId": "review-sanger-ben-lehner-20261130",
+      "url": "https://www.sanger.ac.uk/person/lehner-ben/",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "readMethod": "web_open"
+    },
+    {
+      "sourceId": "review-sanger-muzlifah-haniffa-20261130",
+      "url": "https://www.sanger.ac.uk/external_person/haniffa-muzlifah/",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "readMethod": "web_open"
+    },
+    {
+      "sourceId": "review-sanger-nicholas-thomson-20261130",
+      "url": "https://www.sanger.ac.uk/person/thomson-nicholas/",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "readMethod": "web_open"
+    }
+  ],
+  "sangerDirectoryNote": {
+    "source": "https://www.sanger.ac.uk/people/faculty/",
+    "reviewedAt": "2026-11-30",
+    "scope": "直接读取Current Faculty与Alumni分区；仅将明确列为Current Faculty/Group Leader的个人作为候选草稿入口，未把Alumni或future-start人员写为当前任职。",
+    "futureAppointment": "Simon d'Oelsnitz页面标注starting December 2026；在到任日期前不记为当前Sanger任职。",
+    "aivcTaxonomy": {
+      "directCellModeling": "Mo Lotfollahi AICE：直接细胞行为建模目标，但官网未明确称为virtual cell。",
+      "perturbationPrediction": "Ben Lehner：DNA序列—蛋白/RNA功能的高通量扰动与预测/机制模型，不是全细胞虚拟模型。",
+      "atlasSupport": "Muzlifah Haniffa：单细胞免疫细胞图谱与Human Cell Atlas关联，不等于AIVC。",
+      "notAIVC": "Trevor Lawley和Nicholas Thomson的当前页面分别支持宿主—微生物互作、细菌进化/传播；不因测序或微生物研究自动标注AIVC。"
+    }
   }
 }
