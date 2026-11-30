@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "reviewId": "editorial-2026-11-30-global-source-refresh-01",
+  "verifiedAt": "2026-11-30",
+  "refresh": [
+    {
+      "url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/dani-s-bassett",
+      "scope": "2026-11-30直接读取Yale Engineering官方个人资料正文（web open），核验Wu Tsai Professor of Biomedical Engineering、Psychology附加任职，以及网络结构/功能、脑连接、人类行为和神经精神疾病研究介绍；未进行直接HTTP抓取或正文hash计算，未核验任何接收名额。"
+    },
+    {
+      "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/single-cell-and-spatial-omics-to-investigate-mechanisms-underlying-multiple-sclerosis-and-disease-associated-oligodendroglia-goncalo-castelo-branco-group",
+      "scope": "直接读取Karolinska官方研究组页，核验Gonçalo Castelo-Branco为Group leader/Professor、单细胞与空间转录组/表观组、CRISPR筛选、多发性硬化及少突胶质细胞研究；检查了所列数据资源和代表成果条目，未逐篇阅读全文。"
+    },
+    {
+      "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/multimodal-brain-imaging-daniel-lundqvists-research-group",
+      "scope": "直接读取Karolinska官方研究组页，核验Daniel Lundqvist为Group leader/Professor，研究常规MEG与on-scalp MEG及人脑结构、功能和神经化学；读取页面列出的代表成果条目，未逐篇阅读全文。"
+    },
+    {
+      "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/computational-medicine-and-bioinformatics-trung-nghia-vus-research-group",
+      "scope": "直接读取Karolinska官方研究组页，核验Trung Nghia Vu为Group leader/Principal Researcher，研究单细胞RNA-seq、转录组/宏基因组定量、代谢组NMR、癌症组学和药物基因组学；未据此推断AIVC。"
+    },
+    {
+      "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/research-groups-in-bioinformatics-and-systems-biology",
+      "scope": "直接读取Karolinska官方生物信息学与系统生物学研究组目录，检查其分组和个人研究组链接；仅对本轮实际打开的研究组作具体研究判断，不将整个目录所有成员自动标记为相关方向。"
+    },
+    {
+      "url": "https://www.sanger.ac.uk/people/faculty/",
+      "scope": "直接读取Wellcome Sanger Institute官方Faculty目录当前Faculty/Alumni分区及可见职务；核验目录中明确列出的Group Leader、Senior Group Leader和未来到任标记。未据目录本身为个人补充研究方法或机会状态。"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "review-ki-research-groups-directory-20261130",
+      "id": "review-ki-research-groups-directory-20261130",
+      "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups",
+      "title": "Research groups — Karolinska Institutet official research-group directory",
+      "institution": "Karolinska Institutet",
+      "country": "瑞典",
+      "kind": "directory",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official KI research groups directory; reviewed only the selected entries and linked group pages described in provenance",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接打开Karolinska Institutet官方Research groups目录并检查与本轮主题相关的条目/链接；不是对约全部研究组的穷尽式审阅。"
+      }
+    },
+    {
+      "sourceId": "review-ki-rochellys-diaz-heijtz-20261130",
+      "id": "review-ki-rochellys-diaz-heijtz-20261130",
+      "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/microbiota-gut-brain-axis-and-neurodevelopment-rochellys-diaz-heijtz-research-group",
+      "title": "Rochellys Diaz Heijtz research group — official KI research profile",
+      "institution": "Karolinska Institutet · Department of Neuroscience",
+      "country": "瑞典",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official group research page and Staff and contact section",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接读取官方研究组页与Staff and contact部分，确认Rochellys Diaz Heijtz为Group leader（Affiliated to Research | Docent），研究肠道微生物组、微生物代谢物/肽聚糖、早期环境暴露、ASD/ADHD、婴儿纵向队列、微生物组/代谢组、干细胞及动物模型；页面所列论文只核验题目/作者/年份与页面摘要，未逐篇阅读全文。"
+      }
+    },
+    {
+      "sourceId": "review-ki-lara-kular-lung-brain-20261130",
+      "id": "review-ki-lara-kular-lung-brain-20261130",
+      "url": "https://ki.se/en/research/research-areas-centres-and-networks/research-groups/lung-brain-axis-lara-kulars-team",
+      "title": "Lung-brain Axis — Lara Kular's team, official KI research profile",
+      "institution": "Karolinska Institutet · Department of Clinical Neuroscience / Maja Jagodic research group",
+      "country": "瑞典",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official team research page and Staff and contact section",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接读取官方页面，核验Lara Kular为team group leader、Senior Research Specialist/Docent；页面明确该team隶属Maja Jagodic的Functional (Epi)genomics of Neuroinflammatory Diseases研究组。研究涉及肺—脑轴、吸烟、多组学、表观遗传及多发性硬化神经炎症；不将其误记为独立PI实验室。"
+      }
+    }
+  ],
+  "editorialReviewLog": {
+    "reviewId": "editorial-2026-11-30-global-source-refresh-01",
+    "date": "2026-11-30",
+    "summary": "直接复核Yale Bassett个人页、Karolinska研究组目录及4个相关研究组页面、Sanger当前Faculty目录；新增3条官方来源，刷新6条既有来源。Rochellys Diaz Heijtz仅进入待去重草稿，不计入正式候选。机会状态未变。",
+    "readMethod": "web_open",
+    "scope": "只对实际打开的官方页面记录本轮内容复核；未把搜索索引、HTTP状态或hash变化写成全文人工核验。"
+  }
+}
