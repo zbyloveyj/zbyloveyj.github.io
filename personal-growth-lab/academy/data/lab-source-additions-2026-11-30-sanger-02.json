@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "reviewId": "editorial-2026-11-30-sanger-profiles-02",
+  "verifiedAt": "2026-11-30",
+  "refresh": [],
+  "sources": [
+    {
+      "sourceId": "review-sanger-trevor-lawley-20261130",
+      "id": "review-sanger-trevor-lawley-20261130",
+      "url": "https://www.sanger.ac.uk/person/lawley-trevor/",
+      "title": "Trevor Lawley — Lawley Lab, Host-microbiota interactions",
+      "institution": "Wellcome Sanger Institute",
+      "country": "英国",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official Sanger Faculty / individual profile page; only the visible role and research statements described in provenance were reviewed",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接读取Wellcome Sanger个人页，核验Trevor Lawley为Group Leader；研究黏膜部位（gut、nasopharynx、urogenital tract）微生物与宿主在健康/疾病中的相互作用，使用高通量基因组测序、临床样本和小鼠模型。页面提及C. difficile为其早期研究方向；未将其扩展为当前唯一重点，未阅读全文献。"
+      }
+    },
+    {
+      "sourceId": "review-sanger-mo-lotfollahi-20261130",
+      "id": "review-sanger-mo-lotfollahi-20261130",
+      "url": "https://www.sanger.ac.uk/external_person/lotfollahi-mo/",
+      "title": "Mo Lotfollahi — Artificial Intelligence for Cell Engineering (AICE) Lab",
+      "institution": "Wellcome Sanger Institute",
+      "country": "英国",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official Sanger Faculty / individual profile page; only the visible role and research statements described in provenance were reviewed",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接读取Wellcome Sanger个人页，核验Mo Lotfollahi为Group Leader，属于Cellular Genomics programme；页面明确AI/ML、高通量基因组学、成像和大规模扰动实验，并以建立可模拟细胞对疾病、遗传因素、环境和治疗反应的计算模型为目标。页面未明确使用virtual cell一词，故仅记录为直接细胞行为建模目标，不夸大为已完成的全细胞虚拟模型。"
+      }
+    },
+    {
+      "sourceId": "review-sanger-ben-lehner-20261130",
+      "id": "review-sanger-ben-lehner-20261130",
+      "url": "https://www.sanger.ac.uk/person/lehner-ben/",
+      "title": "Ben Lehner — Lehner Group, Generative Biology",
+      "institution": "Wellcome Sanger Institute",
+      "country": "英国",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official Sanger Faculty / individual profile page; only the visible role and research statements described in provenance were reviewed",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接读取Wellcome Sanger个人页，核验Ben Lehner为Head of Generative Genomics及Senior Group Leader；研究DNA序列到蛋白/RNA功能的预测与机制建模，结合大规模定量扰动实验、测序、统计/机器学习。页面列出Barcelona Collaboratorium联合创始人/共同主席等额外关联，保留为合作关联而非Sanger主聘替代。未阅读全文献。"
+      }
+    },
+    {
+      "sourceId": "review-sanger-muzlifah-haniffa-20261130",
+      "id": "review-sanger-muzlifah-haniffa-20261130",
+      "url": "https://www.sanger.ac.uk/external_person/haniffa-muzlifah/",
+      "title": "Muzlifah Haniffa — Haniffa Group, Genomics of immune cell populations at single-cell resolution",
+      "institution": "Wellcome Sanger Institute",
+      "country": "英国",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official Sanger Faculty / individual profile page; only the visible role and research statements described in provenance were reviewed",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接读取Wellcome Sanger个人页，核验Muzlifah Haniffa为Head of Cellular Genomics、Senior Group Leader、Deputy Director，并兼任University of Cambridge Professor of Clinical Dermatology；研究单细胞基因组学、组织稳态、免疫与疾病发病机制、人类免疫系统发育，并列Human Cell Atlas共同主席身份。此证据支持单细胞/免疫图谱方向，不等于AIVC。未阅读全文献。"
+      }
+    },
+    {
+      "sourceId": "review-sanger-nicholas-thomson-20261130",
+      "id": "review-sanger-nicholas-thomson-20261130",
+      "url": "https://www.sanger.ac.uk/person/thomson-nicholas/",
+      "title": "Nicholas Thomson — Thomson Group, Bacterial genomics and evolution",
+      "institution": "Wellcome Sanger Institute",
+      "country": "英国",
+      "kind": "research_profile",
+      "verifiedAt": "2026-11-30",
+      "parser": "editorial individual-source review",
+      "selector": "Official Sanger Faculty / individual profile page; only the visible role and research statements described in provenance were reviewed",
+      "timestampOrigin": "actual editorial content review; not HTTP status or body hash",
+      "includedCount": 1,
+      "readMethod": "web_open",
+      "reviewedAt": "2026-11-30",
+      "provenance": {
+        "readMethod": "web_open",
+        "reviewedAt": "2026-11-30",
+        "scope": "直接读取Wellcome Sanger个人页，核验Nicholas Robert Thomson为Head of Parasites and Microbes Programme及Group Leader，并兼任London School of Hygiene & Tropical Medicine Professor of Bacterial Genomics and Evolution；研究细菌进化与传播，重点包括性传播和腹泻疾病。该页支持病原体/细菌基因组学，不自动标记为肠道微生物组。未阅读全文献。"
+      }
+    }
+  ],
+  "editorialReviewLog": {
+    "reviewId": "editorial-2026-11-30-sanger-profiles-02",
+    "date": "2026-11-30",
+    "summary": "新增Wellcome Sanger五位当前Faculty/Group Leader的个人研究页来源：Trevor Lawley、Mo Lotfollahi、Ben Lehner、Muzlifah Haniffa、Nicholas Thomson。所有记录仅进入待去重草稿；分别区分宿主—微生物、细胞行为建模、序列扰动预测、单细胞免疫图谱和病原体进化，未将普通微生物学自动标为微生物组或AIVC。",
+    "readMethod": "web_open",
+    "scope": "直接读取Sanger官方Faculty链接到的个人页面与研究描述；未逐篇阅读全文献、未核验招聘/联合培养名额。"
+  }
+}
